@@ -1,0 +1,1274 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+<meta name="theme-color" content="#0f3d2e" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+<meta name="apple-mobile-web-app-title" content="فائضات المَنّ" />
+<title>فائضات المَنّ من رحمات وهّاب المِنَن — ديوان الحبيب عمر بن حفيظ</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400;1,700&family=Aref+Ruqaa:wght@400;700&family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<style>
+  :root {
+    --bg-primary: #f6f2e7;
+    --bg-secondary: #efe9d8;
+    --bg-card: #fffdf8;
+    --bg-elevated: #faf6eb;
+    --text-primary: #1a241f;
+    --text-secondary: #4a5951;
+    --text-muted: #73827a;
+    --accent-primary: #0f3d2e;
+    --accent-secondary: #1b5e47;
+    --accent-gold: #b5892b;
+    --accent-gold-light: #d8ad4c;
+    --accent-gold-soft: rgba(181, 137, 43, 0.12);
+    --accent-primary-soft: rgba(15, 61, 46, 0.08);
+    --border-color: rgba(15, 61, 46, 0.14);
+    --border-gold: rgba(181, 137, 43, 0.35);
+    --shadow-sm: 0 2px 8px rgba(15, 61, 46, 0.06);
+    --shadow-md: 0 8px 24px rgba(15, 61, 46, 0.10);
+    --shadow-lg: 0 16px 40px rgba(15, 61, 46, 0.16);
+    --verse-size: 1.45rem;
+    --radius-sm: 10px;
+    --radius-md: 16px;
+    --radius-lg: 24px;
+    --transition: all 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  body.night-mode {
+    --bg-primary: #0d1713;
+    --bg-secondary: #13211b;
+    --bg-card: #172720;
+    --bg-elevated: #1d3028;
+    --text-primary: #f0ece1;
+    --text-secondary: #b7c4bd;
+    --text-muted: #829189;
+    --accent-primary: #2e8b67;
+    --accent-secondary: #3ca87e;
+    --accent-gold: #dfb24c;
+    --accent-gold-light: #f0c869;
+    --accent-gold-soft: rgba(223, 178, 76, 0.14);
+    --accent-primary-soft: rgba(46, 139, 103, 0.15);
+    --border-color: rgba(240, 236, 225, 0.12);
+    --border-gold: rgba(223, 178, 76, 0.32);
+    --shadow-sm: 0 2px 10px rgba(0, 0, 0, 0.25);
+    --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.38);
+    --shadow-lg: 0 18px 44px rgba(0, 0, 0, 0.55);
+  }
+
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    font-family: 'Cairo', sans-serif;
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+    line-height: 1.75;
+    min-height: 100vh;
+    transition: background-color 0.3s ease, color 0.3s ease;
+    background-image:
+      radial-gradient(circle at 12% 8%, var(--accent-gold-soft) 0%, transparent 38%),
+      radial-gradient(circle at 88% 18%, var(--accent-primary-soft) 0%, transparent 42%);
+  }
+
+  .app-header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: linear-gradient(135deg, #0b2e22 0%, #144836 60%, #1d5d46 100%);
+    color: #fffdf8;
+    border-bottom: 2px solid var(--accent-gold);
+    box-shadow: var(--shadow-md);
+  }
+
+  .header-inner {
+    max-width: 1220px;
+    margin: 0 auto;
+    padding: 14px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    flex-wrap: wrap;
+  }
+
+  .brand-block {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+  }
+
+  .brand-kicker {
+    font-size: 0.78rem;
+    color: var(--accent-gold-light);
+    font-weight: 600;
+    letter-spacing: 0.2px;
+  }
+
+  .brand-title {
+    font-family: 'Aref Ruqaa', 'Amiri', serif;
+    font-size: clamp(1.35rem, 2.8vw, 1.95rem);
+    font-weight: 700;
+    line-height: 1.35;
+    color: #ffffff;
+  }
+
+  .brand-subtitle {
+    font-size: 0.82rem;
+    color: rgba(255, 253, 248, 0.85);
+  }
+
+  .header-controls {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+
+  .icon-btn {
+    background: rgba(255, 253, 248, 0.12);
+    color: #fffdf8;
+    border: 1px solid rgba(216, 173, 76, 0.45);
+    border-radius: var(--radius-sm);
+    padding: 8px 12px;
+    font-family: 'Cairo', sans-serif;
+    font-size: 0.85rem;
+    font-weight: 600;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    transition: var(--transition);
+  }
+
+  .icon-btn:hover, .icon-btn.active {
+    background: var(--accent-gold);
+    color: #0e1e18;
+    border-color: var(--accent-gold-light);
+    transform: translateY(-1px);
+  }
+
+  .hero-banner {
+    max-width: 1220px;
+    margin: 22px auto 12px;
+    padding: 0 20px;
+  }
+
+  .hero-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border-gold);
+    border-radius: var(--radius-lg);
+    padding: 24px 26px;
+    box-shadow: var(--shadow-sm);
+    position: relative;
+    overflow: hidden;
+  }
+
+  .hero-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    right: 0;
+    left: 0;
+    height: 4px;
+    background: linear-gradient(90deg, var(--accent-gold), var(--accent-primary), var(--accent-gold));
+  }
+
+  .hero-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+
+  .hero-basmala {
+    font-family: 'Amiri', serif;
+    font-size: 1.55rem;
+    color: var(--accent-primary);
+    font-weight: 700;
+    margin-bottom: 6px;
+  }
+
+  .hero-desc {
+    color: var(--text-secondary);
+    font-size: 0.96rem;
+    max-width: 780px;
+  }
+
+  .stats-row {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 12px;
+    margin-top: 18px;
+  }
+
+  .stat-box {
+    background: var(--bg-elevated);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
+    padding: 12px 14px;
+    text-align: center;
+  }
+
+  .stat-num {
+    font-size: 1.45rem;
+    font-weight: 800;
+    color: var(--accent-primary);
+    line-height: 1.2;
+  }
+
+  .stat-label {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+    margin-top: 2px;
+  }
+
+  .controls-section {
+    max-width: 1220px;
+    margin: 14px auto 18px;
+    padding: 0 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .search-bar-wrap {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 10px;
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
+    padding: 10px 14px;
+    box-shadow: var(--shadow-sm);
+  }
+
+  .search-input {
+    width: 100%;
+    border: none;
+    background: transparent;
+    color: var(--text-primary);
+    font-family: 'Cairo', sans-serif;
+    font-size: 0.98rem;
+    outline: none;
+    padding: 4px 8px;
+  }
+
+  .search-scope {
+    border: 1px solid var(--border-color);
+    background: var(--bg-elevated);
+    color: var(--text-primary);
+    border-radius: var(--radius-sm);
+    padding: 6px 12px;
+    font-family: 'Cairo', sans-serif;
+    font-size: 0.88rem;
+    font-weight: 600;
+    cursor: pointer;
+    outline: none;
+  }
+
+  .filter-pills {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    align-items: center;
+  }
+
+  .pill-btn {
+    background: var(--bg-card);
+    color: var(--text-secondary);
+    border: 1px solid var(--border-color);
+    border-radius: 999px;
+    padding: 7px 15px;
+    font-family: 'Cairo', sans-serif;
+    font-size: 0.86rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: var(--transition);
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+  }
+
+  .pill-btn:hover {
+    border-color: var(--accent-gold);
+    color: var(--text-primary);
+  }
+
+  .pill-btn.active {
+    background: var(--accent-primary);
+    color: #ffffff;
+    border-color: var(--accent-primary);
+  }
+
+  .pill-count {
+    background: rgba(255, 255, 255, 0.18);
+    padding: 1px 7px;
+    border-radius: 999px;
+    font-size: 0.76rem;
+  }
+
+  .pill-btn:not(.active) .pill-count {
+    background: var(--bg-secondary);
+    color: var(--text-secondary);
+  }
+
+  .main-grid {
+    max-width: 1220px;
+    margin: 0 auto 48px;
+    padding: 0 20px;
+    display: grid;
+    grid-template-columns: 350px 1fr;
+    gap: 20px;
+    align-items: start;
+  }
+
+  @media (max-width: 960px) {
+    .main-grid {
+      grid-template-columns: 1fr;
+    }
+    .search-bar-wrap {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  .index-panel {
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-lg);
+    padding: 16px;
+    box-shadow: var(--shadow-sm);
+    max-height: 76vh;
+    overflow-y: auto;
+    position: sticky;
+    top: 86px;
+  }
+
+  @media (max-width: 960px) {
+    .index-panel {
+      position: static;
+      max-height: 360px;
+    }
+  }
+
+  .panel-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 10px;
+    margin-bottom: 12px;
+    border-bottom: 1px solid var(--border-color);
+  }
+
+  .panel-title {
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--accent-primary);
+  }
+
+  .result-badge {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+    background: var(--bg-elevated);
+    padding: 2px 9px;
+    border-radius: 999px;
+    border: 1px solid var(--border-color);
+  }
+
+  .poem-index-item {
+    width: 100%;
+    text-align: right;
+    background: transparent;
+    border: 1px solid transparent;
+    border-radius: var(--radius-sm);
+    padding: 10px 12px;
+    margin-bottom: 6px;
+    cursor: pointer;
+    transition: var(--transition);
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    color: var(--text-primary);
+    font-family: 'Cairo', sans-serif;
+  }
+
+  .poem-index-item:hover {
+    background: var(--bg-elevated);
+    border-color: var(--border-color);
+  }
+
+  .poem-index-item.active {
+    background: var(--accent-primary-soft);
+    border-color: var(--accent-gold);
+  }
+
+  .index-item-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.78rem;
+    color: var(--text-muted);
+  }
+
+  .index-item-title {
+    font-family: 'Amiri', serif;
+    font-size: 1.12rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    line-height: 1.45;
+  }
+
+  .index-item-meta {
+    font-size: 0.78rem;
+    color: var(--text-secondary);
+  }
+
+  .reader-panel {
+    background: var(--bg-card);
+    border: 1px solid var(--border-gold);
+    border-radius: var(--radius-lg);
+    padding: 26px 28px;
+    box-shadow: var(--shadow-md);
+  }
+
+  @media (max-width: 600px) {
+    .reader-panel {
+      padding: 18px 16px;
+    }
+  }
+
+  .poem-toolbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    padding-bottom: 14px;
+    margin-bottom: 18px;
+    border-bottom: 1px solid var(--border-color);
+  }
+
+  .poem-tags {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+
+  .tag-chip {
+    font-size: 0.8rem;
+    font-weight: 600;
+    padding: 4px 11px;
+    border-radius: 999px;
+    background: var(--bg-elevated);
+    border: 1px solid var(--border-color);
+    color: var(--accent-primary);
+  }
+
+  .tag-chip.gold {
+    background: var(--accent-gold-soft);
+    border-color: var(--border-gold);
+    color: var(--accent-gold);
+  }
+
+  .poem-actions {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+
+  .action-btn {
+    background: var(--bg-elevated);
+    color: var(--text-primary);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-sm);
+    padding: 6px 12px;
+    font-family: 'Cairo', sans-serif;
+    font-size: 0.84rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: var(--transition);
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+  }
+
+  .action-btn:hover {
+    border-color: var(--accent-gold);
+    background: var(--accent-gold-soft);
+  }
+
+  .poem-heading {
+    font-family: 'Amiri', serif;
+    font-size: clamp(1.55rem, 3vw, 2.15rem);
+    font-weight: 700;
+    color: var(--accent-primary);
+    line-height: 1.45;
+    margin-bottom: 8px;
+  }
+
+  .poem-occasion {
+    background: var(--bg-elevated);
+    border-right: 4px solid var(--accent-gold);
+    padding: 10px 14px;
+    border-radius: var(--radius-sm);
+    color: var(--text-secondary);
+    font-size: 0.92rem;
+    margin-bottom: 22px;
+  }
+
+  .verses-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .verse-row {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    gap: 14px;
+    padding: 12px 14px;
+    border-radius: var(--radius-md);
+    background: var(--bg-elevated);
+    border: 1px solid transparent;
+    transition: var(--transition);
+  }
+
+  .verse-row:hover {
+    border-color: var(--border-gold);
+    box-shadow: var(--shadow-sm);
+  }
+
+  @media (max-width: 720px) {
+    .verse-row {
+      grid-template-columns: 1fr;
+      gap: 6px;
+      text-align: center;
+    }
+    .verse-divider {
+      display: none;
+    }
+  }
+
+  .sadr, .ajuz {
+    font-family: 'Amiri', serif;
+    font-size: var(--verse-size);
+    line-height: 1.95;
+    color: var(--text-primary);
+    font-weight: 400;
+  }
+
+  .sadr {
+    text-align: right;
+  }
+
+  .ajuz {
+    text-align: left;
+  }
+
+  @media (max-width: 720px) {
+    .sadr, .ajuz {
+      text-align: center;
+    }
+  }
+
+  .verse-divider {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    min-width: 44px;
+  }
+
+  .verse-num {
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: var(--accent-gold);
+    background: var(--accent-gold-soft);
+    border: 1px solid var(--border-gold);
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .verse-share-mini {
+    background: transparent;
+    border: none;
+    color: var(--text-muted);
+    cursor: pointer;
+    font-size: 0.85rem;
+    padding: 2px 6px;
+    border-radius: 6px;
+    transition: var(--transition);
+  }
+
+  .verse-share-mini:hover {
+    color: var(--accent-primary);
+    background: var(--accent-primary-soft);
+  }
+
+  .footnotes-box {
+    margin-top: 24px;
+    padding: 16px 18px;
+    background: var(--bg-elevated);
+    border: 1px dashed var(--border-gold);
+    border-radius: var(--radius-md);
+  }
+
+  .footnotes-title {
+    font-size: 0.92rem;
+    font-weight: 700;
+    color: var(--accent-gold);
+    margin-bottom: 8px;
+  }
+
+  .footnote-item {
+    font-size: 0.88rem;
+    color: var(--text-secondary);
+    margin-bottom: 6px;
+    line-height: 1.65;
+  }
+
+  .poem-nav-footer {
+    margin-top: 26px;
+    padding-top: 16px;
+    border-top: 1px solid var(--border-color);
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+
+  .modal-backdrop {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.62);
+    backdrop-filter: blur(4px);
+    z-index: 200;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 18px;
+  }
+
+  .modal-backdrop.open {
+    display: flex;
+  }
+
+  .modal-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border-gold);
+    border-radius: var(--radius-lg);
+    max-width: 660px;
+    width: 100%;
+    max-height: 90vh;
+    overflow-y: auto;
+    padding: 22px;
+    box-shadow: var(--shadow-lg);
+  }
+
+  .modal-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 14px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid var(--border-color);
+  }
+
+  .modal-title {
+    font-size: 1.08rem;
+    font-weight: 700;
+    color: var(--accent-primary);
+  }
+
+  .close-modal-btn {
+    background: var(--bg-elevated);
+    border: 1px solid var(--border-color);
+    color: var(--text-primary);
+    border-radius: 8px;
+    padding: 4px 10px;
+    cursor: pointer;
+    font-family: 'Cairo', sans-serif;
+    font-weight: 700;
+  }
+
+  .card-preview-wrap {
+    display: flex;
+    justify-content: center;
+    margin: 12px 0 16px;
+  }
+
+  #shareCanvas {
+    max-width: 100%;
+    height: auto;
+    border-radius: var(--radius-md);
+    border: 1px solid var(--border-gold);
+    box-shadow: var(--shadow-md);
+  }
+
+  .modal-form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin-bottom: 14px;
+  }
+
+  @media (max-width: 560px) {
+    .modal-form-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  .form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  .form-label {
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: var(--text-secondary);
+  }
+
+  .form-select, .form-textarea {
+    border: 1px solid var(--border-color);
+    background: var(--bg-elevated);
+    color: var(--text-primary);
+    border-radius: var(--radius-sm);
+    padding: 8px 10px;
+    font-family: 'Cairo', sans-serif;
+    font-size: 0.88rem;
+  }
+
+  .form-textarea {
+    grid-column: 1 / -1;
+    min-height: 76px;
+    font-family: 'Amiri', serif;
+    font-size: 1.15rem;
+  }
+
+  .toast-msg {
+    position: fixed;
+    bottom: 22px;
+    left: 50%;
+    transform: translateX(-50%) translateY(20px);
+    background: #0b2e22;
+    color: #fffdf8;
+    border: 1px solid var(--accent-gold);
+    padding: 10px 18px;
+    border-radius: 999px;
+    font-size: 0.88rem;
+    font-weight: 600;
+    box-shadow: var(--shadow-lg);
+    opacity: 0;
+    pointer-events: none;
+    transition: all 0.3s ease;
+    z-index: 300;
+  }
+
+  .toast-msg.show {
+    opacity: 1;
+    transform: translateX(-50%) translateY(0);
+  }
+
+  .app-footer {
+    text-align: center;
+    padding: 24px 16px 36px;
+    color: var(--text-muted);
+    font-size: 0.85rem;
+    border-top: 1px solid var(--border-color);
+    background: var(--bg-secondary);
+  }
+</style>
+</head>
+<body>
+
+<header class="app-header">
+  <div class="header-inner">
+    <div class="brand-block">
+      <span class="brand-kicker">مركز النور للدراسات والأبحاث — تريم • حضرموت</span>
+      <h1 class="brand-title">فائضات المَنّ من رحمات وهّاب المِنَن</h1>
+      <span class="brand-subtitle">من نظم الكبير العلامة الحبيب عمر بن محمد بن سالم بن حفيظ نفع الله به</span>
+    </div>
+    <div class="header-controls">
+      <button class="icon-btn" id="fontDecBtn" title="تصغير الخط">أ-</button>
+      <button class="icon-btn" id="fontIncBtn" title="تكبير الخط">أ+</button>
+      <button class="icon-btn" id="nightModeBtn" title="تبديل الوضع الليلي">🌙 ليلي</button>
+      <button class="icon-btn" id="openCardModalBtn" title="تصميم بطاقة شعرية">🖼️ بطاقة بيت</button>
+    </div>
+  </div>
+</header>
+
+<section class="hero-banner">
+  <div class="hero-card">
+    <div class="hero-top">
+      <div>
+        <div class="hero-basmala">بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ</div>
+        <p class="hero-desc">
+          ديوان شعري رقمي تفاعلي يضم قصائد الحبيب عمر بن حفيظ حفظه الله من ديوان <strong>«فائضات المَنّ من رحمات وهّاب المِنَن»</strong> (إصدار مركز النور للدراسات والأبحاث)، مع فهرس ذكي، وبحث شامل، وتصنيفات موضوعية، وقارئ مريح، ومصمم بطاقات للمشاركة.
+        </p>
+      </div>
+    </div>
+    <div class="stats-row">
+      <div class="stat-box">
+        <div class="stat-num" id="totalPoemsStat">0</div>
+        <div class="stat-label">إجمالي القصائد</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-num" id="totalVersesStat">0</div>
+        <div class="stat-label">إجمالي الأبيات</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-num" id="categoriesCountStat">0</div>
+        <div class="stat-label">الأقسام والموضوعات</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-num" id="currentFontStat">100%</div>
+        <div class="stat-label">حجم خط القراءة</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="controls-section">
+  <div class="search-bar-wrap">
+    <input
+      type="text"
+      id="searchInput"
+      class="search-input"
+      placeholder="ابحث بكلمة أو شطر أو مناسبة أو اسم علم أو قافية..."
+      autocomplete="off"
+    />
+    <select id="searchScope" class="search-scope" aria-label="نطاق البحث">
+      <option value="all">بحث شامل (العنوان، المناسبة، الأبيات)</option>
+      <option value="title">في العناوين والمناسبات</option>
+      <option value="verses">في أبيات القصائد فقط</option>
+      <option value="rhyme">بالقافية أو البحر</option>
+    </select>
+  </div>
+  <div class="filter-pills" id="categoryPills"></div>
+</section>
+
+<main class="main-grid">
+  <aside class="index-panel">
+    <div class="panel-header">
+      <span class="panel-title">فهرس القصائد</span>
+      <span class="result-badge" id="indexCountBadge">0 قصيدة</span>
+    </div>
+    <div id="poemIndexList"></div>
+  </aside>
+
+  <article class="reader-panel" id="readerPanel">
+    <div class="poem-toolbar">
+      <div class="poem-tags" id="poemTags"></div>
+      <div class="poem-actions">
+        <button class="action-btn" id="copyPoemBtn">📋 نسخ القصيدة</button>
+        <button class="action-btn" id="shareCurrentCardBtn">🎨 بطاقة من القصيدة</button>
+      </div>
+    </div>
+    <h2 class="poem-heading" id="poemTitle"></h2>
+    <div class="poem-occasion" id="poemOccasion" style="display:none;"></div>
+    <div class="verses-list" id="versesList"></div>
+    <div class="footnotes-box" id="footnotesBox" style="display:none;">
+      <div class="footnotes-title">حواشٍ وفوائد التوثيق</div>
+      <div id="footnotesContent"></div>
+    </div>
+    <div class="poem-nav-footer">
+      <button class="action-btn" id="prevPoemBtn">→ القصيدة السابقة</button>
+      <button class="action-btn" id="nextPoemBtn">القصيدة التالية ←</button>
+    </div>
+  </article>
+</main>
+
+<div class="modal-backdrop" id="cardModal">
+  <div class="modal-card">
+    <div class="modal-head">
+      <span class="modal-title">تصميم بطاقة بيت شعري للمشاركة</span>
+      <button class="close-modal-btn" id="closeCardModalBtn">✕</button>
+    </div>
+
+    <div class="modal-form-grid">
+      <div class="form-group">
+        <label class="form-label" for="cardThemeSelect">نمط البطاقة</label>
+        <select id="cardThemeSelect" class="form-select">
+          <option value="emerald">زمردي وذهبي (تريمي أصيل)</option>
+          <option value="parchment">مخطوط ورقي وذهبي</option>
+          <option value="midnight">ليلي هادئ ونوراني</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label class="form-label" for="cardVerseSelect">اختر بيتاً من القصيدة الحالية</label>
+        <select id="cardVerseSelect" class="form-select"></select>
+      </div>
+      <div class="form-group" style="grid-column: 1 / -1;">
+        <label class="form-label" for="cardCustomText">نص البيت على البطاقة (يمكن تعديله)</label>
+        <textarea id="cardCustomText" class="form-textarea"></textarea>
+      </div>
+    </div>
+
+    <div class="card-preview-wrap">
+      <canvas id="shareCanvas" width="800" height="500"></canvas>
+    </div>
+
+    <div style="display:flex; justify-content:flex-end; gap:10px; flex-wrap:wrap;">
+      <button class="action-btn" id="copyVerseTextBtn">📋 نسخ نص البيت</button>
+      <button class="icon-btn" id="downloadCardBtn" style="background:var(--accent-primary); color:#fff;">⬇️ تحميل البطاقة (PNG)</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast-msg" id="toastMsg"></div>
+
+<footer class="app-footer">
+  ديوان <strong>«فائضات المَنّ من رحمات وهّاب المِنَن»</strong> — من نظم الحبيب عمر بن محمد بن سالم بن حفيظ • إصدار مركز النور للدراسات والأبحاث
+</footer>
+
+<script>
+const POEMS_DATA = [
+  {
+    id: 1,
+    title: "في وداع مقام سيدنا الحسين بالقاهرة",
+    category: "المقامات والزيارات",
+    rhyme: "قافية الألف",
+    meter: "بحر الخفيف",
+    occasion: "قال رضي الله عنه في وداع مقام سيدنا الحسين بالقاهرة من بحر الخفيف",
+    verses: [
+      ["حَانَ حينُ الرُّجوع يَا أوفياء", "مِنْ رِحاب بها يفيض العطاء"],
+      ["سَاحَةِ الفَضْلِ والسَّخا والمزايا", "سَاحَةِ السَّبْطِ نُورُنَا والضَّياءُ"],
+      ["يَا حَبِيبِي الْحُسَينُ أَنتَ ملاذ", "أنتَ مَقصُودُنا وأنتَ الرَّجاءُ"],
+      ["قد وردنا الحمى نؤملُ عَطْفاً", "وَحَناناً وأَنْتُمُ الْكُرَمَاءُ"],
+      ["لا يَعُودُ النَّزِيلُ إِلَّا مُوفّى", "حَظِّهُ والنَّصِيبُ يا أَسْخِياءُ"],
+      ["مَعدِنُ الْجُودِ أَنْتُمُ يَا حُصُونِي", "بَلْ وَأَنتُمْ دَواؤُنَا والشَّفَاءُ"],
+      ["إِنَّنِي فِي الحِمَى حَطَطْتُ رِحَالِي", "وَبِأَعْتَابِكُمْ يَطِيبُ الثَّوَاءُ"],
+      ["وعكوفي على الدَّوَامِ بِوادِي", "فَضْلِكُمْ يَا كِرَامُ يَا أَصْفِيَاءُ"],
+      ["فَاقْبلوني وأكرموني وقولوا", "قد وهبْنَاكَ فَوقَ مَا قَدْ تَشَاءُ"],
+      ["أنتُمُ عُدَّتِي وكيفَ رُجُوعِي", "عَن حِماكُمْ وَأَنتُمُ الْفُضَلاءُ"],
+      ["يا حبيبي ويا طبيبي وسؤلي", "أسرعوا بالغياث ضاق الفضاء"],
+      ["انظرونا وزمرة رافقونــــا", "والذين لهم حبيبي ولاء"],
+      ["والقريب وذا الحقوق علينـــا", "ثُمَّ أهل الوجود يا أوفياء"],
+      ["يا ابن فاطمة حياتي وروحي", "بفناكُمْ نزلتُ نِعمَ الفناء"],
+      ["يا ابن بنتِ الرَّسولِ أَنتُمْ أصول", "فَصِلُوا الابن أيها الآباء"],
+      ["مقصدي رؤية الحبيب عيانا", "خاطبوه لكم يجاب النداء"],
+      ["وَبِذَاكَ اللِّقَاءِ دَائِماً يَا", "سَادَتِي يَطِيبُ لَنَا اللِّقَاءُ"],
+      ["فِي سُرُورٍ وَبَهْجَةٍ وَحُبُورٍ", "وَوِصَالٍ بِهِ يَزُولُ الشَّقَاءُ"],
+      ["وَيَعُمُّ الْبِقَاعَ طُرّاً رَخَاءٌ", "وَصَلَاحٌ لِلْحَالِ شَرْقاً وَغَرْباً"],
+      ["وَارْتِفَاعٌ لِأَهْلِهِ وَاعْتِلَاءٌ", "وَظُهُوراً لِلدِّينِ فِي كُلِّ قُطْرٍ"],
+      ["فَاشْفَعُوا إِنَّكُمْ لَنَا الشُّفَعَاءُ", "وَالْمُرَادَاتِ أَنْتَ غَوْثِي بِهَا أَدْرَى"],
+      ["وَلَدَى اللَّهِ أَنْتُمُ الْوُجَهَاءُ", "وَالْوَسِيلَةُ أَنْتُمْ يَا حُصُونِي"],
+      ["دَائِمَاتٌ لَيْسَ لَهُنَّ انْقِضَاءُ", "مَعَ جَدِّكُمْ صَلَوَاتُ رَبِّي وَعَلَيْكُمْ"],
+      ["وَأَبِيكُمْ مَلَاذُنَا وَاللَّجَاءُ", "وَعَلَى أُمِّكُمْ سُرُورِي وَنُورِي"],
+      ["وَلَقَدْ ضَمَّكُمْ جَمِيعاً كِسَاءُ", "وَأَخِيكُمْ أَبِي مُحَمَّدٍ ذُخْرِي"],
+      ["وَعَلَى صَحْبِ جَدِّكَ النُّجَبَاءُ", "وَعَلَى آلِكُمْ وَكُلِّ ذَوِيكُمْ"],
+      ["كُمْ فَأَنْتُمْ لِأَهْلِ الْهُدَى أَوْلِيَاءُ", "وَعَلَى مَنْ أَحَبَّكُمْ وَتَوَلَّاكُمْ"],
+      ["يَغْمُرُ الْكَوْنَ مِنْهُ طُرّاً سَنَاءُ", "وَسَلَامٌ يَتْلُو سَلَاماً دَوَاماً"]
+    ],
+    footnotes: []
+  },
+  {
+    id: 2,
+    title: "مصاحبة الرجال ذوي الوفاء",
+    category: "الحكمي",
+    rhyme: "قافية الألف",
+    meter: "بحر الوافر",
+    occasion: "قال رضي الله عنه في ١٣ شعبان ١٤١٤ هـ من بحر الوافر",
+    verses: [
+      ["مصاحبة الرجال ذوي الوفاء", "نعيم الخلد في دار الفَنَاءِ"],
+      ["مرافقة الكرام أجل غُنْم", "بذي الدنيا وفي دارِ البَقَاءِ"],
+      ["فرافق أهلَ عِلْمِ النُّورِ تحظى", "بأحلى العيش في أصفا الهناء"],
+      ["فيا الله مِنْ عَيْشِ كَرِيمٍ", "مع الأخيار في حُلَلِ الصَّفاءِ"],
+      ["تقابلك المسرة كل حين", "إذا هبتْ نُسَيْمَاتُ النَّقَاءِ"],
+      ["وتظفر بالأماني والمزايا", "وتصبو حين كَشْفٍ للغطاء"],
+      ["وَلَكِنْ نَشْوَةٌ تَجَاجُ الْعَطَاءِ", "ثُمَّ تَصْبُو لِلْمَعَانِي وَالصَّفَاءِ"],
+      ["مَعَ الْأَحْبَابِ فِي غُرَفِ اللِّقَاءِ", "شَوْقُ الْفُؤَادِ لِخَيْرِ عَيْشٍ فَوَا"],
+      ["جِوَارُ النُّورِ مُبْهِرُ كُلِّ رَائِي", "حَضَائِرُ قُدْسِ مَوْلَانَا تَعَالَى السَّنَاءِ"],
+      ["فَيَا اللَّهُ مَنْ ذَاكَ أَحْمَدُ يَغْشَى سَنَاهَا", "مَحَاضِرُ الْقُرْبِ وَالْأُنْسِ وَالْوَفَاءِ"],
+      ["شُمُوسُ الْوَصْلِ فِي أُفُقِ السَّمَاءِ", "عَلَيْهِ اللَّهُ صَلَّى مَا أَضَاءَتْ"],
+      ["وَأَصْحَابٌ حَبَوْا صَافِي الْوَلَاءِ", "وَالْآلِ مَعَادِنِ كُلِّ سِرٍّ مَعَ"]
+    ],
+    footnotes: []
+  },
+  {
+    id: 3,
+    title: "في فرقة الضياء بديار آل بن سميط",
+    category: "المقامات والزيارات",
+    rhyme: "قافية الألف",
+    meter: "بحر مجزوء الكامل",
+    occasion: "وقال رضي الله عنه ليلة الثلاثاء ٢٩ شعبان ١٤١٨هـ في فرقة الضياء بديار آل بن سميط بالغرفة من بحر مجزوء الكامل",
+    verses: [
+      ["يا واهب النعماء", "واسع العطاء يا"],
+      ["لفرقة الضياء", "بعين عطف انظر"],
+      ["وغاية الرجاء", "لهم نوالاً هب"],
+      ["سُفُنِ النَّجَاءِ فِي", "سَبِيلاً بِهِمْ اسلك"],
+      ["القادَةِ العُلَماءِ", "خيار الأمة مع"],
+      ["وباليد البَيْضَاءِ", "شرعك ويخدمون"],
+      ["السماء يا رافع", "وكُنْ هُمْ وَصُنْهُمْ"],
+      ["من واسع النعماء", "وزِدْهُمْ بهم واهد"],
+      ["من سائر البلاء", "واحرسهم واحفظهم"],
+      ["في القطر والأَنْحَاءِ", "النَّفْعَ بِهِمْ وحَقِّقِ"],
+      ["بِجَاهِ خَيْرِ خَلْقِكَ", "وَأَوْجَهِ الشُّفَعَاءِ"],
+      ["نَبِيِّكَ المُعَظَّمْ", "مُقَدَّمِ الوُجَهَاءِ"],
+      ["وصحبه جميعاً", "وَحِزْبِهِ الشُّرَفَاءِ"],
+      ["ما أشرقت أنوار", "بِأَبْهَجِ السَّنَاءِ"],
+      ["وعَمَّتِ البرايا", "بلامع الضياء"]
+    ],
+    footnotes: []
+  },
+  {
+    id: 4,
+    title: "الله قوم بذكر المصطفى طربوا",
+    category: "الحكمي",
+    rhyme: "قافية الباء",
+    meter: "بحر البسيط",
+    occasion: "قال رضي الله عنه من بحر البسيط",
+    verses: [
+      ["الله قوم بذكر المصطفى طَرِبوا", "وَمِنْ حِياض ودادِ الظُّهْرِ قـد شـربـوا"],
+      ["هم الأحبة في العليا لهم قبب", "فلا يمسُّهُمُ هَم ولا نَصَبٌ"],
+      ["دَارَتْ عليهم كُؤوس الوصلِ فِي سُرُرِ", "هناء قَدْ كُشِفَتْ عَن سَرِّهِمْ حُجُبُ"],
+      ["طابوا وطاب لهم سعي على عجل", "إلى الإله فحتى منه اقتربوا"],
+      ["لله ما نازلتهم من لطائفه", "حتى بتشريفه إليه قد نُسِبوا"],
+      ["ليس لهم قط هم غير خالقهم", "في حضرة الله داموا وَصْفُهُمْ أَدب"],
+      ["فالكـــل راج لفـــضل الله منتظر", "في كل حين وللنفحات مرتقب"],
+      ["في كل طرفة عينٍ لَهُمُ فَرحٌ", "بالله ليس لهم في غيره طلب"],
+      ["فأشرق النُّورُ من طلعةِ صَفْوَتِهِ", "عليهمُ فَسُبُوا بِسِرِّهِ وحُبُوا"],
+      ["وداد طه عليه الله بارتنـــــا", "صلى وسلَّمَ والآل ومن صحبوا"],
+      ["ما غرد الطير في الأغصان وانتعشت", "أرواح أهل الولا من حدوه طَرِبوا"]
+    ],
+    footnotes: []
+  },
+  {
+    id: 5,
+    title: "في الحبيب زين بن إبراهيم بن سميط",
+    category: "المدائح",
+    rhyme: "قافية الباء",
+    meter: "بحر الكامل",
+    occasion: "وقال رضي الله عنه ظهر يوم الأربعاء الثامن من شهر شوال المبارك ١٤٠٢هـ في الحبيب البركة السيد الكريم زين بن إبراهيم بن سميط حفظه الله ومتع به في خير وعافية من بحر الكامل",
+    verses: [
+      ["أهلاً بكم يا ابن الكرام ومرحبا", "بِمَجِيئِكُمْ سُرَّ الفؤادُ وأُطْرِبَا"],
+      ["وَلَئِنْ تَكرَّمْتُمْ علينا بالزيا", "رَةِ إِنَّ ذَا حَقٌّ علينا وَجَبَا"],
+      ["لكنه من ضمن أخلاق لَكُمْ", "حَسُنَتْ ووصفٍ لَكُمُ قد أَعْذبا"],
+      ["أهلاً بمن قد سار يقفُوا إِثْرَ أَسْ", "لاف کرام عُظَاءَ نُجَبا"],
+      ["مِن عِتْرَةِ الهادي حبيب الله خَيْ", "ر الخَلْقِ أَعْظَمِهِمْ لَدَيْهِ مَرَاتِنَا"],
+      ["يا سَيِّدِي يَا زَيْنُ يَا مَن وَصْفُهُ", "زَيْنُ والذَّكْرِ لربي صَحِبَا"],
+      ["أكرَمْتُمُونَا إِذْ نَزَلْنَا سُوحَكُمْ", "وَعَمِلْتُمُ مَعَنَا الْجَمِيلَ الطَّيِّبَا"],
+      ["وَلَكُمْ أَفَدْنَا مِن نَفَائِسِ عِلْمِكُمْ", "درراً مِنَ العِلْمِ تفوقُ الذَّهَبَـا"],
+      ["فجزاكم عنا الإله مكارماً", "وحباكم فضلاً وأعلى الرتبا"],
+      ["وَلْتَسْأَلُوا اللَّهَ لَنَا يا سيدي", "يَمْنَحُنَا فضلاً عطاءً أَرْحَبًا"],
+      ["ويجودُ مِنْهُ بنظرة يُصْلِحْ بها", "أحوال عبد طالما قد أذنبا"],
+      ["يتنـور القلب ويضحي صافياً", "في كُلِّ حين للإله مُراقبـــا"],
+      ["فننال خالص حُبِّهِ وودادِهِ", "وبمنه الرحب يُزيل الحجبا"],
+      ["وسَلُوهُ يصلح أمر أمةِ أَحَمدٍ", "ويُعَجِّلُ الفرج العميم الأقربا"],
+      ["أهلاً ونسأل من إلهي أن يعيــ", "يد العيد هذا وينيل الأربا"],
+      ["بحبيبه المختار خير الأنبيا", "صلى عليه اللهُ ما هَبَّتْ صَبَا"],
+      ["وعلى صحابته الكرام وآلــــه", "الأرفعين مراتباً ومناقبا"]
+    ],
+    footnotes: []
+  },
+  {
+    id: 6,
+    title: "مرحباً بوفد محافظة البيضاء إلى شعب نبي الله هود",
+    category: "المقامات والزيارات",
+    rhyme: "قافية الباء",
+    meter: "بحر الكامل",
+    occasion: "وقال رضي الله عنه: مرحباً بجماعة وفدوا من محافظة البيضاء إلى شعب نبي الله هود عليه وعلى نبينا أفضل الصلاة والسلام من بحر الكامل",
+    verses: [
+      ["حفت عنايــات العـلي الوهاب", "ركباً يوم مرابع الأحباب"],
+      ["متوجهين إلى منازل سادة", "وَرِثُوا المشفَعَ أطيب الأطياب"],
+      ["فاة فأدبني إلـهـي) ثُمَّ هُمْ", "قد أُدبــوا بــه أحسن الآداب"],
+      ["یا مرحباً في ربع أهل مودتي", "ساحاتِ فـضـل غــامرٍ مُنْسَابِ"],
+      ["في بقعة بالطاهرين تَطَهَّرَتْ", "في منزلِ الغَيْثِ الهَنِي الصَّبَّابِ"],
+      ["في ربع أهل الجود أصل سَعادتي", "وأساس نجحي حاضر ومآب"],
+      ["يا مرحباً بالواصلين إلى الحمى", "طبْتُم بمشي طَيِّبٍ وذَهَابِ"],
+      ["وبعودة حسنى ونيــل كـرامــة", "بوجاهَةِ الأَقْطابِ والأَنْجَابِ"],
+      ["بل بوجَاهَاتِ النَّبِيِّ محمد", "وأخيه هود ذي العطا المنساب"],
+      ["فتوجهوا بالصِّدْقِ تُحْظُوا بالذي", "قد رُمْتُمُ في عاجل ومَآبِ"],
+      ["وَاسْتَمْطِرُوا كَرَمَ الكَرِيمِ بِذِلَّةٍ", "في تَوْبَة للواسِعِ التَّوَّابِ"],
+      ["وانووا بصدق نصر دينِ حَبِيبِهِ", "والنَّشْرَ للدَّعْوَةِ والآداب"],
+      ["وإلى حمى نيل المكارم فانصبوا", "دَرَجاً نُقَيِّمُ سائر الأسباب"],
+      ["والسَّبَبُ الأَقْوَى طُهُورُ بواطن", "عن كبر أو حقد وعن إعجاب"],
+      ["والصدق في حبّ النبي محمد", "والآل والـعـــرة والأصحاب"],
+      ["مَعْ وَجْهَةٍ تَقْوَى وَحُسْنِ تَتَبُّع", "وتولّـــع بـمــــودَّةِ الأَطْيَابِ"],
+      ["بالقول والأفعال والحركات والـ", "سَّكَناتِ والأموال والأكساب"],
+      ["فَلْتَجْعَلُوا الدَّعْوَةَ فِي بَادٍ وَمَا", "يَبْطُنُ مظهر كونِكُمْ بالباب"],
+      ["فسيفتح الوهَّابُ أبواب الرضا", "أكرم بهذا المحسن الوَهَّابِ"],
+      ["ووصيتي أن تُكْثِرُوا الصَّلَواتِ والـ", "تَسْلِيمَ في شَوق وفي إطناب"],
+      ["لحبيب رب العرش خير مشفع", "صلى عليه الله في الأحقاب"]
+    ],
+    footnotes: []
+  },
+  {
+    id: 7,
+    title: "في زيارة الإمام أبي بكر العدني بن عبد الله العيدروس بعدن",
+    category: "المقامات والزيارات",
+    rhyme: "قافية الباء",
+    meter: "بحر الكامل",
+    occasion: "وقال رضي الله عنه وهو ذاهب إلى عدن لزيارة سيدنا الإمام أبي بكر العدني بن عبد الله بن أبي بكر العيدروس من بحر الكامل",
+    verses: [
+      ["حطَّتْ رواحلنا على الأبواب", "في ساحة الأفراد والأقطاب"],
+      ["ومواطِنِ الكَرَمِ الوسيع ومصـدر الـ", "إحسان والإسدا بِغَيرِ حِساب"],
+      ["في حضْرَةِ القُطب العظيم إمامنا", "حاوي الخلافة سيد الأحباب"],
+      ["مَنْ خَصَّهُ رَبُّ العُلا بمواهب", "أعظم برب العرش من وهاب"],
+      ["الله أكبر قد وردنا للحما", "نرجو ضيافَةَ نُخْبَةِ الأَطْيَابِ"],
+      ["حاشا يُخَيِّبُ من أتاه قاصداً", "وهم الكرام وواسعو الأبواب"],
+      ["يارب بابن العيدروس المرتقي", "أعلى الذرى حقق جميع طلابي"],
+      ["أصلح لنا الحالاتِ وارحم ضعفنا", "هبنا السعادة في الــدنـا ومـــآب"],
+      ["واجمع بطه خير خلقك شملنا", "في بهجـة نــــسـقـى ألــــ شراب"],
+      ["وانظر إلينا وإلى من ودنا", "نظرات ود المحسن الوهاب"],
+      ["كي نرتقي القِمَمَ الرَّفِيعَةَ فِي هَنَا", "ونحــوز أسرار أولي الألباب"],
+      ["يارب حقق بالنبي رجاءنا", "واصلح شِئُونَ مرابع الأَحْبَابِ"],
+      ["لنرى لواء الحق يعلو ظاهراً", "في قمع كلِّ كذَّابِ"],
+      ["ونری صفات القوم فينـا قـد بـدت", "والحارسين وكتـــاب"],
+      ["ورَاثِ طه المصطفى عَلَمِ الهُدَى", "خير البرية أطيب الأطياب"],
+      ["صل عليهِ وآلِهِ أهـل الهــدى", "ومحب أهل البيت والأَصْحَابِ"]
+    ],
+    footnotes: []
+  },
+  {
+    id: 8,
+    title: "الله أوجدنا لنعمر أرضه",
+    category: "الحكمي",
+    rhyme: "قافية الباء",
+    meter: "بحر الكامل",
+    occasion: "وقال رضي الله عنه من بحر الكامل",
+    verses: [
+      ["الله أوجدنا لِنَعْمُرَ أَرضَهُ", "بالشرع والتقـــوى وبـــالآداب"],
+      ["فالعاملون بها سيصلح شأنهم", "في الدين والدنيا ويــوم مــآب"],
+      ["والغافلون المعرضون يذيقهم", "هنا وفي الأخرى أشد عذاب"]
+    ],
+    footnotes: []
+  },
+  {
+    id: 9,
+    title: "يا رب صلِّ على الراقي إلى الرتب",
+    category: "المدائح",
+    rhyme: "قافية الباء",
+    meter: "بحر البسيط",
+    occasion: "وقال رضي الله عنه من بحر البسيط",
+    verses: [
+      ["يا ربّ صلِّ على الراقي إلى الرُّتَبِ", "في ليلة السبع والعشرين من رَجَب"],
+      ["في ليلة القُدْسِ أَمَّ الرُّسُلَ سَيِّدُنا", "طه الحبيب إمامُ العُجْمِ والعَرَبِ"],
+      ["علا على السبع ناجي الله خالقه", "في رتبة قد علَـتْ حقاً على الرُّتَبِ"],
+      ["مِن دُونِهِ الرّسل والأملاك أجمعُهُمْ", "لقاب قوسين أو أدنى اصطفي وحبي"],
+      ["ا يا رب وفَّرْ عطانا هَبْ لنا حِكَماً", "ولا تخيب رجانا للدُّعا اسْتَجِبِ"],
+      ["واجمع وألف قلوب المسلمين على", "ما ترتضيه ونفس سائِرَ الكُرَبِ"],
+      ["يا رب وانظر إلينا هب لنا فرجاً", "واجعل لنا مخرجاً من أي ما نَصَبِ"],
+      ["بارك لنا في الذي أعطيته وتَوَلَّـ", "نا وعــاف وسلَّمْنَا مِن العَطَـبِ"]
+    ],
+    footnotes: [
+      "هذا البيت ليس من نظم الحبيب عمر فهو يُكرر في مثل هذه القصيدة، والثلاثة الأبيات التي تليه من نظم الحبيب عمر وما بعدها من نظم والده الحبيب محمد بن سالم بن حفيظ."
+    ]
+  },
+  {
+    id: 10,
+    title: "سأطلب علم الحبيب النبي",
+    category: "الحكمي",
+    rhyme: "قافية الباء",
+    meter: "بحر المتقارب",
+    occasion: "وقال رضي الله عنه من بحر المتقارب",
+    verses: [
+      ["سأطلب علم الحبيب النبي", "بإخلاص قصد وبالأدب"],
+      ["فمن يلزمُ الصِّدْقَ نال الذي", "تمنى من القصدِ والأَرَبِ"]
+    ],
+    footnotes: []
+  },
+  {
+    id: 11,
+    title: "علوم النبي دواء القلوب",
+    category: "الحكمي",
+    rhyme: "قافية الباء",
+    meter: "بحر المتقارب",
+    occasion: "وقال رضي الله عنه من بحر المتقارب",
+    verses: [
+      ["عُلُومُ النَّبِي دواء القلوب", "يُنَقَّى بها القلب عن كل شوب"],
+      ["ويغفر ربي جميع الذُّنُوب", "ويستر فضلاً جميع العيوب"],
+      ["ويُصلِح أحوالنا كَرَماً", "ويرضى علينا بفضله يتوب"],
+      ["وصلى الإله على المصطفى", "حبيب الإله طبيب القلوب"],
+      ["وآله أهيل الكرم والوفا", "وأصحابه ما انجلين الكروب"]
+    ],
+    footnotes: []
+  },
+  {
+    id: 12,
+    title: "الحول حال بمشطة البركات",
+    category: "المقامات والزيارات",
+    rhyme: "قافية التاء",
+    meter: "بحر الكامل",
+    occasion: "قال رضي الله عنه من البحر الكامل بمناسبة ذكرى حول جده الإمام العارف الحبيب سالم بن حفيظ بمشطة يوم الجمعة ٢٩ رجب ١٤١٣هـ",
+    verses: [
+      ["الحول حال بمشطة البركات", "في روضة من أزهر الروضات"],
+      ["لله كَمْ مِنْ مِنحَةٍ وعطية", "في باطن الدهر وكم نفحات"],
+      ["تُهْدَى بواسطة الكرام أولي التَّقَى", "ورات طه سيد السَّادَاتِ"],
+      ["من كُلِّ أَوَّابٍ منيب متضلع", "في العلم ذي خشيات"],
+      ["متلقياً عن قادة وأئمة", "عن قادة عن قدوة القادات"],
+      ["يروي المعارف عن هداة سادة", "عن سادَةٍ عن سيد السَّادَاتِ"],
+      ["فتسلسلت أنوار طه فيهم", "فهُمُ النُّجُومُ خُنْدُس الظلماتِ"],
+      ["مثلُ الإمامِ نزيلِ مِشْطَةَ مِن سَمَتْ", "آياته في الفضل والإِخْبَاتِ"],
+      ["قمر بدا فيهِ الضَّمَائِرُ نُورَتْ", "وتزكت الأنفُسُ من عاهات"],
+      ["كان مع القرآن في قَرَنٍ فَلا", "تلقاه إلا تالي الآيات"],
+      ["بتدبر وتأمل وتخشع", "وحليف ذكر الله في الخلوات"],
+      ["متواضع فله التواضع شيمَةٌ", "قـد حـــل منها ذروة القمات"],
+      ["ذا عِنَّةٍ وفُتُوةٍ وأمانة", "وزهــادة في فاني اللذات"],
+      ["من فِتْيَةٍ ليس لهم من همَّةٍ", "في الفانيـات بسائر الحالات"],
+      ["بل همة تسمو لنيل مكارم", "عظمى ونيل أكابر الدرجات"],
+      ["هِمَمٌ سَمَتْ فَوقَ العُلا بجهادِهِمْ", "في الله يـــا لله مـــــن"],
+      ["وله التلقــي عـــن شيوخ قادة", "سرح الوجود وحاملي الرايات"],
+      ["كالعيدروس الحبر وابن محمد", "مفتي الديار وجامع الأشتات"],
+      ["مع نجله وعلي بن محمد", "بحر المحبة جالي الظلمات"],
+      ["أعني به الحبشي مع الحبر الفتى الـ", "عطاس أحمد معدن البركــات"],
+      ["هذا وكم كم من أئمة عصره", "فلقد روى عن أكرمين ثقات"],
+      ["وانظر إلى الثبت المبارك منحة الـ", "مولى ترى من أشرف الأثبات"],
+      ["ترك المعارف والمكارم بعده", "وابناً غدا أَسَداً لدى الفَزَعَاتِ"],
+      ["لا يختشي في الله لومة لائــــم", "قمر سما يَهْدِي طريق هداة"],
+      ["قـــد عـــاش الله الكريم مجاهـــداً", "ومكابداً مقتحم العقبات"],
+      ["ولَئِن مضى فَعَلِيُّنَا المشهورُ نُسْ", "خته له سعي إلى الدرجات"],
+      ["فالله يرحمهُمْ وَيُخْلِفُ منهُمُ", "أمثالهم في هذه البلدات"],
+      ["ياربنا فارفع لهم درجاتهم", "ضاعف عليهم أجزل الخيرات"],
+      ["بارك لهم في الهم ويُحِبّهِمْ", "والأقربين مع ذوي الوصلات"],
+      ["وقد اجتمعنا حول قبر حبيبنا", "في ساعة من أبرك الساعات"],
+      ["ونمـــد أيـــدي فقرنا ورجائينـــا", "الله باري الأرضِ والسَّمَواتِ"],
+      ["يا ربنا امنحنا تقبل جمعنا", "واغفر لنا يا غافر الزَّلَّاتِ"],
+      ["واصلح لنا الأحوال واقض حوائج الـ", "كل وسامحنا عن الهفوات"],
+      ["وأمنن علينا بالرضى وتولنا", "في كل حال واكفنا الآفات"],
+      ["واصلح شئون المسلمين وكُن لهم", "وارفع جميع الضُّر والعاهات"],
+      ["وأعد عوائد جمعنا للمسلم ين", "جميعهم يا قابل الدعوات"],
+      ["بالمصطفى وذويه والصحب الكرا", "م وتابعيهم في مدى الأوقات"],
+      ["أزكى صلاتك والسلام على النَّبِي", "وعليهم يا واسِعَ الرَّحَمَاتِ"]
+    ],
+    footnotes: []
+  },
+  {
+    id: 13,
+    title: "على العبد أن ينوي بصدق",
+    category: "الحكمي",
+    rhyme: "قافية الحاء",
+    meter: "بحر الطويل",
+    occasion: "قال رضي الله عنه من بحر الطويل",
+    verses: [
+      ["على العبد أن ينوي بصدق وربُّه", "يُعِينُ ويَهْدِيهِ ويحبو ويمنح"],
+      ["وَمَنْ صالح النيات قد كان زاده", "إلى الله يلقى المكرمات ويربح"],
+      ["وسائر أعمال الأنام منوطة", "بنيَّاتِهِمْ قَولُ النَّبِيِّ يُصَرِّحُ"]
+    ],
+    footnotes: [
+      "إشارة لحديث الصحيحين المشهور (إنما الأعمال بالنيات...)."
+    ]
+  }
+];
+</script>
+</body>
+</html>
