@@ -1,0 +1,26 @@
+{
+  "name": "فائضات المنّ — ديوان الحبيب عمر بن حفيظ",
+  "short_name": "فائضات المنّ",
+  "description": "الديوان الرقمي فائضات المنّ من رحمات وهّاب المنن — مركز النور للدراسات والأبحاث",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f6f2e7",
+  "theme_color": "#0f3d2e",
+  "icons": [
+    {
+      "src": "icon-192.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
